@@ -34,25 +34,3 @@ Early development. Follow progress on [X](https://x.com/paulomartins_w).
 **Paulo Martins**: developer and CNPI-certified investment analyst (APIMEC), Brazil.
 
 > ArimateIA is an educational tool and does not provide individualized investment advice.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
